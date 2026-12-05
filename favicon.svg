@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 1000 1000">
+  <style>
+    .badge { fill: #000; }
+    @media (prefers-color-scheme: dark) { .badge { fill: #fff; } }
+  </style>
+  <path class="badge" fill-rule="evenodd" d="M200 200H450A50 50 0 0 1 500 150H700A50 50 0 0 1 750 200H1000A100 100 0 0 1 1100 300V900A100 100 0 0 1 1000 1000H200A100 100 0 0 1 100 900V300A100 100 0 0 1 200 200Z
+    M600 375A100 100 0 1 0 600 575A100 100 0 1 0 600 375Z
+    M600 620C500 620 350 670 350 750A75 75 0 0 0 425 825H775A75 75 0 0 0 850 750C850 670 700 620 600 620Z"/>
+</svg>

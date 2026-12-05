@@ -237,6 +237,10 @@
     background-size: 14px 14px;
   }
   .project-banner svg { width: 46px; height: 46px; position: relative; z-index: 1; }
+  .project-banner.has-img { height: auto; aspect-ratio: 16/9; display: block; }
+  .project-banner.has-img::after { display: none; }
+  .project-banner.has-img img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; transition: transform .3s; }
+  .project-banner.has-img:hover img { transform: scale(1.04); }
   .project-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
   .project-category { color: var(--light-gray-70); font-size: 13px; font-weight: 300; }
   .project-year { color: var(--accent-2); font-size: 12px; }
@@ -623,12 +627,13 @@
       <ul class="project-list">
         <li class="project-item active" data-filter-item data-category="machine learning">
           <div class="project-card">
-            <div class="project-banner"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="12" width="36" height="24" rx="3"/><path d="M6 19h36M12 30h8"/></svg></div>
+            <a class="project-banner has-img" href="https://canva.link/fi58eukyk90oz5w" target="_blank" rel="noopener" aria-label="Open the Credit Default Prediction presentation"><img src="img/credit-default.png" alt="Title slide: Artificial Neural Network for credit card default prediction" width="1920" height="1080" loading="lazy"></a>
             <div class="project-meta"><span class="project-category">Machine Learning</span><span class="project-year">2025</span></div>
             <h3 class="project-title">Credit Default Prediction with ANN</h3>
             <p class="project-text">An Artificial Neural Network predicting loan default from 30,000 bank customer records (26 features), including data cleaning, feature engineering, and hyperparameter tuning with Keras Tuner.</p>
             <div class="metrics"><span class="metric">Recall 0.60 → 0.63</span><span class="metric">False negatives 528 → 488</span><span class="metric">Accuracy 75%</span></div>
             <div class="project-tags"><span class="chip">Python</span><span class="chip">TensorFlow</span><span class="chip">Keras Tuner</span></div>
+            <a class="project-link" href="https://canva.link/fi58eukyk90oz5w" target="_blank" rel="noopener">View presentation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
           </div>
         </li>
         <li class="project-item active" data-filter-item data-category="machine learning">
@@ -652,7 +657,7 @@
         </li>
         <li class="project-item active" data-filter-item data-category="web development">
           <div class="project-card">
-            <div class="project-banner"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="38" height="30" rx="3"/><path d="M5 16h38"/><circle cx="10" cy="12" r=".8" fill="currentColor"/><circle cx="14" cy="12" r=".8" fill="currentColor"/><path d="M11 22h14M11 28h10M30 22h7v10h-7z"/></svg></div>
+            <a class="project-banner has-img" href="https://departemen-radian.site" target="_blank" rel="noopener" aria-label="Open the Radian Department website"><img src="img/radian.webp" alt="Screenshot of the Radian Department website home page" loading="lazy"></a>
             <div class="project-meta"><span class="project-category">Frontend Developer</span><span class="project-year">2026</span></div>
             <h3 class="project-title">Radian Department Official Website</h3>
             <p class="project-text">An interactive organization profile site with a dark/light theme built on CSS variables, an SVG org chart, activity slideshow, team slider, and program modals, deployed on Vercel with web analytics.</p>
@@ -662,7 +667,7 @@
         </li>
         <li class="project-item active" data-filter-item data-category="web development">
           <div class="project-card">
-            <div class="project-banner"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 40h36"/><rect x="9" y="28" width="5" height="10"/><rect x="17" y="18" width="5" height="20"/><rect x="25" y="10" width="5" height="28"/><rect x="33" y="22" width="5" height="16"/></svg></div>
+            <a class="project-banner has-img" href="https://nilai-post-test.vercel.app" target="_blank" rel="noopener" aria-label="Open the Post-Test Score Analytics Portal"><img src="img/post-test.png" alt="Screenshot of the post-test analytics portal with difficulty bars and a box plot" loading="lazy"></a>
             <div class="project-meta"><span class="project-category">Frontend · Data Viz</span><span class="project-year">2026</span></div>
             <h3 class="project-title">Post-Test Score Analytics Portal</h3>
             <p class="project-text">An exam analytics portal pulling live data from the Supabase REST API. Every chart (histogram, quartile box plot, and difficulty chart for 12 questions) is built without external libraries, plus individual score lookup.</p>
@@ -672,7 +677,7 @@
         </li>
         <li class="project-item active" data-filter-item data-category="web development">
           <div class="project-card">
-            <div class="project-banner"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8h16v10a8 8 0 0 1-16 0V8z"/><path d="M16 12H9v3a6 6 0 0 0 7 6M32 12h7v3a6 6 0 0 1-7 6M24 26v6M17 40h14M19 40l1-8h8l1 8"/></svg></div>
+            <a class="project-banner has-img" href="https://matek-ambis.vercel.app" target="_blank" rel="noopener" aria-label="Open Matek Ambis"><img src="img/matek-ambis.webp" alt="Screenshot of Matek Ambis showing search, filters, and competition cards" loading="lazy"></a>
             <div class="project-meta"><span class="project-category">Web Developer</span><span class="project-year">2026</span></div>
             <h3 class="project-title">Matek Ambis: Competition Info Portal</h3>
             <p class="project-text">A portal listing competitions for math students (data science, business case, essay, poster). Data is managed in Google Sheets and served through a Google Apps Script API, with search, category/status/fee filters, deadline sorting, saved bookmarks, and dark mode.</p>
@@ -682,7 +687,7 @@
         </li>
         <li class="project-item active" data-filter-item data-category="web development">
           <div class="project-card">
-            <div class="project-banner"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M42 8 6 22l13 4 4 13 19-31z"/><path d="m19 26 9-6"/></svg></div>
+            <a class="project-banner has-img" href="https://kelas-matek.vercel.app" target="_blank" rel="noopener" aria-label="Open the class group directory"><img src="img/kelas-matek.png" alt="Screenshot of the class group directory with stats and a table of WhatsApp links" loading="lazy"></a>
             <div class="project-meta"><span class="project-category">Full-stack Developer</span><span class="project-year">2026</span></div>
             <h3 class="project-title">Class Group Link Verification System</h3>
             <p class="project-text">A central directory of WhatsApp/LINE class groups with search, filters, and table/grid views. New submissions are approved or rejected via Telegram bot inline buttons and written straight to the live database, with duplicate checks.</p>
